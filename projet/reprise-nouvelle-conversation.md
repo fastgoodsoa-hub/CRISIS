@@ -6,7 +6,7 @@
 
 - **Titre :** CRISIS
 - **Sous-titre :** Comment survivre à une crise ?
-- **Collection :** Synesis (même collection que « Réussir sa vie et être heureux », mais c'est un livre à part, dans un dépôt à part : ne pas mélanger les deux).
+- **Collection :** aucune mention (retirée partout le 23 déc. 2026). « Réussir sa vie et être heureux » est un livre à part, dans un dépôt à part : ne pas mélanger les deux.
 - **Auteur :** Rudy Martin, publié sous le pseudonyme **Paul DOURIS**.
 - **Édition :** autoédition Amazon KDP, broché 6 × 9 po (15,24 × 22,86 cm), intérieur noir et blanc ; papier blanc ou crème pas encore choisi.
 - **Sujet :** les grandes crises traversées par l'humanité depuis l'effondrement de l'âge du bronze (environ 3 200 ans), ce qu'elles nous apprennent, et comment réagir à titre individuel : avant, pendant, après.
@@ -75,13 +75,13 @@ Conclusion : les invariants qui reviennent dans toutes les crises.
 
 Annexes : frise chronologique, checklist personnelle de préparation, bibliographie.
 
-## Couverture (V3, validée le 27 nov. 2026)
+## Couverture (V4 du 23 déc. 2026 : V3 validée, sans la mention de collection)
 
-- **Fichier :** `pdf/Couverture - CRISIS, comment survivre à une crise V3.pdf` (couverture complète 4e + dos + 1re, prête pour KDP, aplatie à 600 ppp). Un fichier « GUIDES » montre la coupe, les marges de sécurité et la zone du code-barres ; il ne faut jamais l'envoyer à KDP.
+- **Fichier :** `pdf/Couverture - CRISIS, comment survivre à une crise V4.pdf` (couverture complète 4e + dos + 1re, prête pour KDP, aplatie à 600 ppp). Un fichier « GUIDES » montre la coupe, les marges de sécurité et la zone du code-barres ; il ne faut jamais l'envoyer à KDP.
 - **Mise en page :** la même que « Réussir sa vie ». Le haut est crème, la bande du bas rouge brique (#9E3B2C) avec le texte en crème. Le dessin du Cri d'Edvard Munch (domaine public), en gravure noire faite avec Gemini, est encadré à droite. Polices Roboto condensé.
-- **Première :** « COLLECTION SYNESIS », « CRISIS », « Comment survivre à une crise ? », l'accroche, « Paul DOURIS ».
+- **Première :** « CRISIS », « Comment survivre à une crise ? », l'accroche, « Paul DOURIS ».
 - **Accroche :** « Ce que nous apprennent 3 200 ans de guerres, de krachs et d'épidémies, de l'âge du bronze à nos jours ». La durée de 3 200 ans vient de la crise la plus ancienne du plan, l'effondrement de l'âge du bronze.
-- **Dos (lu de bas en haut) :** Paul DOURIS · CRISIS — COMMENT SURVIVRE À UNE CRISE ? · SYNESIS.
+- **Dos (lu de bas en haut) :** Paul DOURIS · CRISIS — COMMENT SURVIVRE À UNE CRISE ?
 - **Le dos est provisoire :** il est calculé sur 228 pages en papier blanc (13,04 mm). Il faudra le recalculer avec le nombre de pages final : pages × 0,002252 po en papier blanc, pages × 0,0025 po en crème.
 - **Quatrième (texte validé, à faire évoluer avec l'écriture) :**
 

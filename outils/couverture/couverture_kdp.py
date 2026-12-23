@@ -1,4 +1,4 @@
-"""Couverture complète KDP (4e + dos + 1re) — collection Synesis.
+"""Couverture complète KDP (4e + dos + 1re).
 
 Usage :
   python3 couverture_kdp.py [livre=reussir|crisis] tome=1 pages=228 papier=blanc version=1 [texte4=...] [guides] [sortie=...]
@@ -102,7 +102,6 @@ def construire(sortie):
     c.setFillColor(NOIR)
     xg = XF + MARGE
     larg_titre = CAD[2] - xg
-    espace(c, 'COLLECTION SYNESIS', 'RobotoCond-Bold', 8.5, xg, YB + TH - 0.55, 1.6)
     # Titre : toutes les lignes au même corps, calé sur la ligne la plus longue
     lignes = PR['titre']
     pt = larg_titre * IN / max(pdfmetrics.stringWidth(l, 'RobotoCond-Black', 1) for l in lignes)
@@ -151,15 +150,10 @@ def construire(sortie):
         pos += pdfmetrics.stringWidth(titre, 'RobotoCond-Black', corps) / IN + 0.25
         if PR['tome']:
             c.drawString(p(pos), base, f'TOME {TOME}')
-        syn = 'SYNESIS'
-        c.setFont('RobotoCond-Bold', 9)
-        t = c.beginText(p(TH - 0.40) - pdfmetrics.stringWidth(syn, 'RobotoCond-Bold', 9) - 6 * 1.2, -9 * 0.711 / 2)
-        t.setCharSpace(1.2); t.textLine(syn); c.drawText(t)
         c.restoreState()
 
     # ---------------- 4e de couverture ----------------
     c.setFillColor(SUR_BANDE)
-    espace(c, 'COLLECTION SYNESIS', 'RobotoCond-Bold', 8.5, X4 + MARGE, YB + 0.5, 1.6)
     if TEXTE4:
         # Texte en deux blocs séparés par une ligne « --- » : le premier sur le crème, le second sur la bande.
         from reportlab.platypus import Paragraph, Frame
